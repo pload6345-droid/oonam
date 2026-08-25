@@ -1,0 +1,76 @@
+<html>
+    <head>
+        <style>
+.loading {
+            position: fixed;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 350px;
+            text-align: center;
+        }
+        
+   .progress {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(
+                90deg,
+                #f59e0b,
+                #facc15
+            );
+            border-radius: 20px;
+        }
+
+        .percent {
+            margin-top: 8px;
+            color: #14532d;
+            font-size: 18px;
+        }
+       
+        .bar {
+            width: 100%;
+            height: 12px;
+            background: #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 0 8px #d4af37;
+        }
+        </style>
+    </head>
+    <body>
+        
+                 <div class="bar">
+            <div class="progress" id="progress"></div>
+        </div>
+
+        <div class="percent" id="percent">
+            0%
+        </div>
+
+           <script>
+
+     
+        let progress = 0;
+
+        let loading = setInterval(function() {
+
+            progress++;
+
+            document.getElementById("progress").style.width =
+                progress + "%";
+
+            document.getElementById("percent").innerHTML =
+                progress + "%";
+
+            if (progress >= 100) {
+
+                clearInterval(loading);
+
+                window.location.href = "third.html";
+
+            }
+
+        }, 50);
+        </script>
+    </body>
+</html>

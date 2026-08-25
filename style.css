@@ -1,0 +1,31 @@
+h1{
+    color: green;
+    text-align: center;
+}
+fieldset{
+    background-color: beige;
+    text-align: center;
+    color: green;
+    border-radius: 5px;
+    border: 2px solid darkgreen;
+}
+label{
+    font-size: 17px;
+}
+body{
+    background: radial-gradient(  circle,
+        #f7eb97 0%,
+        #f8e79b 35%,
+        #f8c6a3 55%,
+        #aeffce 100%);
+        align-items: center;
+}
+.main{
+    width: 60%;
+    margin-left: 20%;
+    margin-top: 8%;
+}
+input{
+    width: auto;
+    height: 22px;
+}
